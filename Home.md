@@ -1,10 +1,12 @@
-# Request
+BASE URL
+============
+http://13.125.41.98:3000
+--------------
 
-## URL
-[GET] ~/home
+# 포유(foru)
 
-| 변수 | 타입 | 설명 |
-|:-------:|:-------:|:-------:|
-|name    |String   |제품 이름     |
-|price    |String   |가격     |
-|count    |String   |재고    |
+### [곡 정보 가져오기](https://github.com/soptaton/soptaton_server/wiki/foru)
+
+# 라이브러리(library)
+
+### [곡 리스트 가져오기](https://github.com/soptaton/soptaton_server/wiki/product)
