@@ -28,6 +28,7 @@ foru
 |thumbnail |String   |앨범 커버     |
 |title |String   |곡 제목     |
 |singer |String   |가수    |
-|likeNum |Int   |좋아요 숫자     |]
+|likeNum |Int   |좋아요 숫자     |
+|isLike |Boolean   |좋아요 여부     |]
 
 ** 메시지 추가 예정**
