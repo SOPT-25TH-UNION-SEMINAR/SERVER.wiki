@@ -5,7 +5,7 @@ http://13.125.41.98:3000
 
 # 포유(foru)
 
-### [곡 정보 가져오기](https://github.com/soptaton/soptaton_server/wiki/foru)
+### [곡 정보 가져오기](https://github.com/SOPT-25TH-UNION-SEMINAR/SERVER/wiki/foru)
 
 # 라이브러리(library)
 
