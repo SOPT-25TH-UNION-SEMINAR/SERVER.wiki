@@ -29,7 +29,7 @@ songs
 |singer |String   |가수    |
 |isLiked |Boolean   |좋아요 여부     |]
 
-***
+```
 {
     "status": 200,
     "success": true,
@@ -55,5 +55,21 @@ songs
           }
           ]
 }
-***
-** 메시지 추가 예정**
+```
+
+**FAIL : 파라미터 값이 잘못된 경우**
+```
+{
+    "status": 400,
+    "success": false,
+    "message": "파라미터 값이 잘못 되었습니다."
+}
+```
+**FAIL : 서버 내부 에러**
+```
+{
+    "status": 500,
+    "success": false,
+    "message": "서버 내부 에러로 인해 조회를 실패했습니다."
+}
+```
