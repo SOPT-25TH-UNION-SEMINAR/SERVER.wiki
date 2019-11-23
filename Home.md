@@ -1,6 +1,6 @@
 BASE URL
 ============
-http://13.125.41.98:3000
+http://13.125.41.98:3000 // 가짜 서버 url
 --------------
 
 # 포유(foru)
@@ -9,4 +9,4 @@ http://13.125.41.98:3000
 
 # 라이브러리(library)
 
-### [곡 리스트 가져오기](https://github.com/soptaton/soptaton_server/wiki/product)
+### [곡 리스트 가져오기](https://github.com/SOPT-25TH-UNION-SEMINAR/SERVER/wiki/library)
