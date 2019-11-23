@@ -13,6 +13,16 @@
 
 **SUCCESS**
 
+
+| 변수 | 타입 | 설명 |
+|:-------:|:-------:|:-------:|
+|status |Int   |상태 코드     |
+|success |Boolean |성공 여부     |
+|message |String   |실행 결과    |
+|data    |JSON Array |응답 데이터     |]
+
+foru
+
 | 변수 | 타입 | 설명 |
 |:-------:|:-------:|:-------:|
 |thumbnail |String   |앨범 커버     |
